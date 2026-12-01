@@ -119,17 +119,17 @@ using Pkg
 pkg"activate @GDSJL"
 
 # install framework
-pkg"add GeoStats@0.91.0"
+pkg"add GeoStats@0.91.2"
 
 # install IO module
-pkg"add GeoIO@1.22.9"
+pkg"add GeoIO@1.22.10"
 
 # install viz modules
-pkg"add CairoMakie@0.15.16"
+pkg"add CairoMakie@0.15.17"
 pkg"add PairPlots@3.0.8"
 
 # install other modules
-pkg"add DataFrames@1.8.2"
+pkg"add DataFrames@1.8.3"
 ```
 
 ```{julia}
